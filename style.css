@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+   font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+.offer{
+    background-color: black;
+    height: 20px;
+    width: 100%;
+    color: white;
+     display: flex;
+    align-items: center;
+    justify-content:center;
+    font-weight: bold;
+
+}
+/* header
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background-color:rgb(245, 245, 249);
+    color: black;
+     width: 100%;
+} */
+.navbar{
+    background-color:rgb(245, 245, 249);
+    color: black;
+     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 25px;
+    gap: 1rem;
+
+}
+.nav-logo p{
+    display: inline;
+    margin-left: 15px;
+    font-size: 16px ;
+    font-weight: bolder;
+    
+}
+.nav-logo{
+    width: 70%;
+ 
+}
+.border{
+    border: 1.5px solid black;
+}
+
+.logo{
+    color: black;
+    background-image: url("./images/logo-crocs-kMY.svg");
+     height: 60px;
+   width: 150px;
+   background-size: cover;
+   margin-left: 40px;
+   border: none;
+}
+.nav-search
+{
+    display: flex;
+    align-items: center;
+    background: rgb(245, 242, 242);
+    border: 1.5px solid black;
+    padding: 5px 9px;
+   border-radius: 3px;
+
+
+}
+.nav-search input
+{
+    border: none;
+    background: transparent;
+    outline: none; 
+}
+.cart-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+.cart-container i{
+    font-size: 25px;
+}
+.sec1{
+    background-color:white;
+    height: 20px;
+    width: 100%;
+    color: black;
+     display: flex;
+    align-items: center;
+    justify-content:center;
+    font-weight: bold;
+   
+   
+}
+.sec2{
+    width:100%;
+    height: 1300;
+}
+.sec2 img{
+    width: 100%;
+}
+.heading{
+    height: 30px;
+    background: #f5f5f5;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 100px;
+
+}
+
+
+
+.sec3main{
+    display: flex;
+    
+}
+.sec3{
+    
+      background: #f5f5f5;
+    display: flex;  
+       justify-content: space-evenly;  
+       align-items: center; 
+      height: 200px;
+       width: 80%; 
+      margin-left: 100px;
+
+
+      
+      
+
+}
+/* .sec3-head{
+    color: black;
+    position: relative;
+    height: 30px;
+    
+} */
+.box{
+     width: 180px;
+     height: 180px;
+      border-radius: 12px;
+      overflow: hidden;
+    
+      box-shadow: 0 4px 10px rgb(63, 57, 57);
+      text-align: center; 
+      display: flex;
+    justify-content: space-evenly; 
+    
+    position: relative;
+}
+
+
+
+.sec3-img1{
+     display: block; 
+    width: 100%;
+}
+
+.box1-cont{
+    position:absolute;
+    left: 0px;
+    bottom: 0;
+    background: #fff;
+    color: black;
+    padding: 5px;
+    width: 100%;
+}
+.sec4{
+    width: 80%;
+    margin-left: 100px;
+    margin-top: 25px;
+}
+.footer-panel1{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+     justify-content: space-evenly; 
+     margin-top: 40px;
+
+
+}
+.footer-panel1 i{
+    font-size: 30px;
+    text-align: center;
+    margin-left: 40px;
+}
+.footer-panel1 p{
+    margin-top: 10px;
+    font-size: 12px;
+}
+.footer-panel2{
+    background-color: black;
+    color: #fff;
+    height: 100px;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  
+}
+.footer-panel2 p{
+    
+}
+.footer-panel2 button{
+    font-size: 18px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    font-weight: bold;
+    padding: 0px 5px;
+
+}
+.footer-panel3{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    display: flex;
+      justify-content: space-evenly; 
+      font-weight: bold;
+      padding: 0px 60px;
+
+
+}
+.border{
+    /* border-bottom: 2.5px solid white; */
+}
+.box1{
+    margin-top: 20px;
+    font-size: 18px;
+}
+/* panel4---------------------- */
+.panel4{
+    background-color: rgb(6, 1, 1);
+    color: #fff;
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+     list-style-type: none;
+    
+
+}
+.panel4 h3{
+    text-underline-position: below;
+     
+}
+.div1 ul{
+     list-style-type: none;
+}
+
+
+
+
+
+
